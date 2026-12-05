@@ -32,10 +32,10 @@ public class Student
     {
         double avg = average();
 
-        if (avg >= 90) return "A";
-        else if (avg >= 80 && avg < 90) return "B";
-        else if (avg >= 70 && avg < 80) return "C";
-        else if (avg >= 60 && avg < 70) return  "D";
+        if (avg >= 85) return "A";
+        else if (avg >= 80 ) return "B";
+        else if (avg >= 70) return "C";
+        else if (avg >= 60) return  "D";
         else return "F";
     }
 }
