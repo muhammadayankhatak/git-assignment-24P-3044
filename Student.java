@@ -1,0 +1,29 @@
+
+
+public class Student 
+{
+    private String name;
+    private int rollNo;
+    private double[] marks;
+    
+    public Student(String name, int rollNo, double[] marks)
+    {
+        this.name = name;
+        this.rollNo = rollNo;
+        this.marks = marks;
+    }
+
+    public double average()
+    {
+        if (marks == null || marks.length == 0) 
+        {
+            return 0.0;            
+        }
+
+        double total = 0.0;
+
+        for (double mark: marks) total += mark;
+
+        return (total / marks.length);
+    }
+}
